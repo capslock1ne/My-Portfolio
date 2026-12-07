@@ -14,7 +14,7 @@
     );
 
     --main-txt-color: rgb(224, 224, 224);
-    --main-txt2-color: rgb(240, 180, 210);
+    --main-txt2-color: rgb(76, 123, 252);
     --header-bg-color: rgb(31, 30, 30);
 
     --page-bg: #0a0a0a;
@@ -942,7 +942,7 @@ header {
 
     width: 320px;
     min-width: 0;
-    height: 420px;
+    height: 450px;
 
     display: flex;
     flex-direction: column;
@@ -1021,19 +1021,27 @@ header {
     transition: all 0.3s ease;
 }
 
+.projects-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1rem !important;
+    gap: 1rem;
+
+}
+
 .btn-demo {
     align-self: flex-start;
 
     height: auto;
-    padding: 0.4rem 0.9rem;
-
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--main-txt2-color);
     color: var(--main-txt-color);
-    background: var(--header-bg-color);
-
-    border-radius: 30px;
+    background: var(transparent);
+    border-radius: 10px;
     font-size: 0.9rem;
     font-weight: bold;
-
+    
     cursor: pointer;
     transition: all 0.3s ease;
 }
@@ -1048,21 +1056,17 @@ header {
     align-self: flex-end;
 
     height: auto;
-    padding: 0.4rem 0.9rem;
-    margin-top: -2rem;
-
+    padding: 0.5rem 1rem;
     color: var(--main-txt-color) !important;
     background: transparent !important;
-
     border: none;
-    border-radius: 30px;
-
+    border-radius: 10px;
     font-size: 0.9rem;
     font-weight: 500;
 
     cursor: pointer;
 
-    box-shadow: 0 2px 8px rgba(255, 212, 241, 0.3);
+    box-shadow: 0 2px 8px rgba(37, 109, 241, 0.3);
 
     transition: all 0.3s ease;
 }
@@ -1544,20 +1548,15 @@ h5 {
     max-width: 450px;
     min-height: 220px;
     height: auto;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     gap: 1rem;
-
     margin: 2rem auto;
     padding: 1.5rem;
-
-    background: rgba(244, 168, 222, 0.03);
-
-    border: 1px solid rgba(240, 180, 210, 0.3);
+    background: rgba(76, 123, 252, 0.03);
+    border: 1px solid rgba(76, 123, 252, 0.3);
     border-radius: 1rem;
 }
 
@@ -1779,7 +1778,8 @@ h5 {
 .rocket-img {
     width: auto;
     height: 40px;
-    margin: 0;
+    float: right;
+    margin-left: 0.5rem;
 }
 
 .form-container {
@@ -1908,22 +1908,15 @@ input:focus {
     position: fixed;
     inset: 0;
     z-index: 2000;
-
     width: 100%;
     height: 100%;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    padding: 1rem;
-
     background: rgba(0, 0, 0, 0.7);
-
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-
     transition:
         opacity 0.3s ease,
         visibility 0.3s ease;
@@ -1945,8 +1938,8 @@ input:focus {
     overflow-y: auto;
 
     padding: 2rem;
-    margin: 0;
-
+    margin: 0 auto;
+    top: 20%;
     background: rgba(0, 0, 0, 0.75);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
@@ -2237,29 +2230,18 @@ input:focus {
     right: 20px;
     bottom: 20px;
     z-index: 999;
-
     width: 45px;
     height: 45px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     color: #fff;
     background: #111;
-
     border-radius: 50%;
-
     font-size: 22px;
     text-decoration: none;
-
     cursor: pointer;
-
-    opacity: 0;
-    visibility: hidden;
-
     transform: translateY(10px);
-
     transition:
         opacity 0.3s ease,
         visibility 0.3s ease,
