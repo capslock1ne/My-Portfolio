@@ -616,7 +616,7 @@ header {
 }
 
 .skills-icon img {
-    width: 50px;
+    width: 50px !important;
     height: auto;
     object-fit: contain;
 }
@@ -649,7 +649,7 @@ header {
 
 .skills-section .box-container .box {
     min-width: 0;
-    min-height: 115px;
+    min-height: 105px;
 
     display: flex;
     flex-direction: column;
@@ -805,6 +805,17 @@ header {
     text-align: center;
 }
 
+.front-end-dev .box img,
+.back-end-dev .box img,
+.other .box img {
+    width: auto;
+    max-width: 75px !important;
+    height: 45px !important;
+
+    object-fit: contain;
+    margin-bottom: 0.7rem;
+}
+
 .front-end-dev .box,
 .back-end-dev .box,
 .other .box {
@@ -914,6 +925,10 @@ header {
     text-align: center;
     line-height: 1.7;
     margin: 1rem auto 2rem;
+    padding: 1.2rem;
+     background: rgba(76, 123, 252, 0.03);
+    border: 1px solid rgba(76, 123, 252, 0.3);
+    border-radius: 1rem;
     max-width: 700px;
 }
 
@@ -1156,6 +1171,7 @@ header {
     transform: none;
 }
 
+
 .edu-container,
 .education-container {
     display: flex;
@@ -1199,7 +1215,14 @@ header {
     color: var(--main-txt-color);
     text-align: center;
     line-height: 1.7;
-
+       color: var(--main-txt-color);
+    text-align: center;
+    line-height: 1.7;
+    margin: 1rem auto 2rem;
+    padding: 1.2rem;
+     background: rgba(76, 123, 252, 0.03);
+    border: 1px solid rgba(76, 123, 252, 0.3);
+    border-radius: 1rem;
     margin: 0 auto 2rem;
     max-width: 700px;
 
@@ -2214,29 +2237,7 @@ input:focus {
     text-align: center;
 }
 
-/* =========================================================
-   UNDERLINE / DECORATIVE ELEMENTS
-========================================================= */
 
-.underline {
-    position: relative;
-}
-
-.underline::after {
-    content: "";
-
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-
-    width: 100%;
-    max-width: 250px;
-    height: 3px;
-
-    background-color: #e4e3e3;
-
-    transform: translateX(-50%);
-}
 
 /* =========================================================
    SCROLL TO TOP
