@@ -2015,7 +2015,8 @@ input:focus {
     position: absolute;
     top: 0.5rem;
     right: 1rem;
-
+    margin-top: -2rem !important;
+  
     color: var(--main-txt2-color);
     font-size: 2rem;
 
