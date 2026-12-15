@@ -118,7 +118,7 @@ form.addEventListener("submit", async function (e) {
 
   document.addEventListener("DOMContentLoaded", function () {
           var typed = new Typed(".typing-text", {
-            strings: ["Web Developer", "UI/UX Designer", "Problem Solver", "Tech Enthusiast"],
+            strings: ["Graphic Designer", "Web Developer", "UI/UX Designer", "Problem Solver", "Tech Enthusiast"],
             typeSpeed: 50,
             backSpeed: 25,
             loop: true
