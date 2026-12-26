@@ -2229,7 +2229,7 @@ input:focus {
   font-size: 22px;
   padding: 12px 16px;
   cursor: pointer;
-  border-radius: 50%;
+  border-radius: 55% !important;
 }
 
 .slider-btn.prev {

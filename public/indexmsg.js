@@ -68,6 +68,8 @@ document.addEventListener("DOMContentLoaded", function () {
      const designImages = [
         "Images/samurai (1).png",
         "Images/quote.png",
+        "Images/design-3.jpg",
+        "Images/design-4.jpg"
       
       ];
 
